@@ -1,0 +1,38 @@
+[
+{
+"messageID": "3774715957",
+"messageCount": 1,
+"recipient": "+27695226709",
+"message": "Hello Yinhla, How are you?",
+"messageHash": "37:1:HELLOYOU?",
+"status": "sent",
+"timestamp": "2025-10-13 13:36:48"
+},
+{
+"messageID": "3774715957",
+"messageCount": 1,
+"recipient": "+27695226709",
+"message": "Hello Yinhla, How are you?",
+"messageHash": "37:1:HELLOYOU?",
+"status": "stored",
+"timestamp": "2025-10-13 13:36:55"
+},
+{
+"messageID": "8381987759",
+"messageCount": 1,
+"recipient": "+27695225709",
+"message": "Hello, How are you?\nPlease get back to me as soon as possible",
+"messageHash": "83:1:HELLO,POSSIBLE",
+"status": "sent",
+"timestamp": "2025-11-19 02:35:49"
+},
+  {
+    "messageID": "8381987759",
+    "messageCount": 1,
+    "recipient": "+27695225709",
+    "message": "Hello, How are you?\nPlease get back to me as soon as possible",
+    "messageHash": "83:1:HELLO,POSSIBLE",
+    "status": "stored",
+    "timestamp": "2025-11-19 02:35:56"
+  }
+]
